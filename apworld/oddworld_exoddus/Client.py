@@ -15,14 +15,12 @@ EVENTS_FILE = "archipelago_events.txt"
 UNLOCKS_FILE = "archipelago_unlocks.txt"
 
 def load_state(path: str) -> dict | None:
-    """
-    Load the current game state, have we started a new seed, is this an existing one
-    """
     try:
         with open(path, "r", encoding="utf-8") as file:
-            return json.load(file)
+            data = json.load(file)
     except (OSError, ValueError):
         return None
+    return data if isinstance(data, dict) else None
 
 def save_state(path: str, state: dict) -> None:
     """
