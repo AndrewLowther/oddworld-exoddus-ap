@@ -36,3 +36,8 @@ jobs:
         with:
           files: oddworld_exoddus.apworld
           generate_release_notes: true
+      
+      - name: Build the tracker zip
+        run: |
+          cd tracker/oddworld_exoddus
+          zip -r ../../oddworld_exoddus_tracker.zip . -x "*.xcf"
