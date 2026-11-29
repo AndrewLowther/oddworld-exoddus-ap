@@ -7,4 +7,5 @@ version_variables = [
     "apworld/oddworld_exoddus/archipelago.json:world_version",
     "poptracker/oddworld_exoddus/manifest.json:package_version",
 ]
+upload_to_vcs_release = true
 build_command = "bash tools/build_release.sh"
