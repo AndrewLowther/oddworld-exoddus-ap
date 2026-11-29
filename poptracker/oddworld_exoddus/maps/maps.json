@@ -1,0 +1,67 @@
+[
+    {
+        "name": "necrum_mines",
+        "location_size": 28,
+        "img": "images/maps/necrum_mines.png"
+    },
+    {
+        "name": "necrum",
+        "location_size": 28,
+        "img": "images/maps/necrum.png"
+    },
+    {
+        "name": "mudomo_vault",
+        "location_size": 28,
+        "img": "images/maps/mudomo_vault.png"
+    },
+    {
+        "name": "mudanchee_vault",
+        "location_size": 28,
+        "img": "images/maps/mudanchee_vault.png"
+    },
+    {
+        "name": "mudanchee_vault_ender",
+        "location_size": 28,
+        "img": "images/maps/mudanchee_vault_ender.png"
+    },
+    {
+        "name": "feeco_depot",
+        "location_size": 28,
+        "img": "images/maps/feeco_depot.png"
+    },
+    {
+        "name": "bonewerkz",
+        "location_size": 28,
+        "img": "images/maps/bonewerkz.png"
+    },
+    {
+        "name": "bonewerkz_ender",
+        "location_size": 28,
+        "img": "images/maps/bonewerkz_ender.png"
+    },
+    {
+        "name": "slig_barracks",
+        "location_size": 28,
+        "img": "images/maps/slig_barracks.png"
+    },
+    {
+        "name": "slig_barracks_ender",
+        "location_size": 28,
+        "img": "images/maps/slig_barracks_ender.png"
+    },
+    {
+        "name": "feeco_depot_ender",
+        "location_size": 28,
+        "img": "images/maps/feeco_depot_ender.png"
+    },
+    {
+        "name": "soulstorm_brewery",
+        "location_size": 28,
+        "img": "images/maps/soulstorm_brewery.png"
+    },
+    {
+        "name": "soulstorm_brewery_ender",
+        "location_size": 28,
+        "img": "images/maps/soulstorm_brewery_ender.png"
+    }
+]

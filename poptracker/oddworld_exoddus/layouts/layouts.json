@@ -1,0 +1,267 @@
+{
+    "tab_overview": {
+        "type": "array",
+        "orientation": "vertical",
+        "content": [
+            {
+                "type": "itemgrid",
+                "item_size": "72,72",
+                "item_margin": "3,3",
+                "rows": [
+                    [
+                        "goal"
+                    ]
+                ]
+            }
+        ]
+    },
+    "tracker_default": {
+        "type": "container",
+        "content": {
+            "type": "tabbed",
+            "tabs": [
+                {
+                    "title": "Overview",
+                    "content": {
+                        "type": "layout",
+                        "key": "tab_overview"
+                    }
+                },
+                {
+                    "title": "Necrum Mines",
+                    "content": {
+                        "type": "layout",
+                        "key": "tab_Necrum Mines"
+                    }
+                },
+                {
+                    "title": "Necrum",
+                    "content": {
+                        "type": "layout",
+                        "key": "tab_Necrum"
+                    }
+                },
+                {
+                    "title": "Mudomo Vault",
+                    "content": {
+                        "type": "layout",
+                        "key": "tab_Mudomo Vault"
+                    }
+                },
+                {
+                    "title": "Mudanchee Vault",
+                    "content": {
+                        "type": "layout",
+                        "key": "tab_Mudanchee Vault"
+                    }
+                },
+                {
+                    "title": "Mudanchee Vault Ender",
+                    "content": {
+                        "type": "layout",
+                        "key": "tab_Mudanchee Vault Ender"
+                    }
+                },
+                {
+                    "title": "FeeCo Depot",
+                    "content": {
+                        "type": "layout",
+                        "key": "tab_FeeCo Depot"
+                    }
+                },
+                {
+                    "title": "Bonewerkz",
+                    "content": {
+                        "type": "layout",
+                        "key": "tab_Bonewerkz"
+                    }
+                },
+                {
+                    "title": "Bonewerkz Ender",
+                    "content": {
+                        "type": "layout",
+                        "key": "tab_Bonewerkz Ender"
+                    }
+                },
+                {
+                    "title": "Slig Barracks",
+                    "content": {
+                        "type": "layout",
+                        "key": "tab_Slig Barracks"
+                    }
+                },
+                {
+                    "title": "Slig Barracks Ender",
+                    "content": {
+                        "type": "layout",
+                        "key": "tab_Slig Barracks Ender"
+                    }
+                },
+                {
+                    "title": "FeeCo Depot Ender",
+                    "content": {
+                        "type": "layout",
+                        "key": "tab_FeeCo Depot Ender"
+                    }
+                },
+                {
+                    "title": "Soulstorm Brewery",
+                    "content": {
+                        "type": "layout",
+                        "key": "tab_Soulstorm Brewery"
+                    }
+                },
+                {
+                    "title": "Soulstorm Brewery Ender",
+                    "content": {
+                        "type": "layout",
+                        "key": "tab_Soulstorm Brewery Ender"
+                    }
+                }
+            ]
+        }
+    },
+    "tab_Necrum Mines": {
+        "type": "dock",
+        "content": [
+            {
+                "type": "map",
+                "maps": [
+                    "necrum_mines"
+                ]
+            }
+        ]
+    },
+    "tab_Necrum": {
+        "type": "dock",
+        "content": [
+            {
+                "type": "map",
+                "maps": [
+                    "necrum"
+                ]
+            }
+        ]
+    },
+    "tab_Mudomo Vault": {
+        "type": "dock",
+        "content": [
+            {
+                "type": "map",
+                "maps": [
+                    "mudomo_vault"
+                ]
+            }
+        ]
+    },
+    "tab_Mudanchee Vault": {
+        "type": "dock",
+        "content": [
+            {
+                "type": "map",
+                "maps": [
+                    "mudanchee_vault"
+                ]
+            }
+        ]
+    },
+    "tab_Mudanchee Vault Ender": {
+        "type": "dock",
+        "content": [
+            {
+                "type": "map",
+                "maps": [
+                    "mudanchee_vault_ender"
+                ]
+            }
+        ]
+    },
+    "tab_FeeCo Depot": {
+        "type": "dock",
+        "content": [
+            {
+                "type": "map",
+                "maps": [
+                    "feeco_depot"
+                ]
+            }
+        ]
+    },
+    "tab_Bonewerkz": {
+        "type": "dock",
+        "content": [
+            {
+                "type": "map",
+                "maps": [
+                    "bonewerkz"
+                ]
+            }
+        ]
+    },
+    "tab_Bonewerkz Ender": {
+        "type": "dock",
+        "content": [
+            {
+                "type": "map",
+                "maps": [
+                    "bonewerkz_ender"
+                ]
+            }
+        ]
+    },
+    "tab_Slig Barracks": {
+        "type": "dock",
+        "content": [
+            {
+                "type": "map",
+                "maps": [
+                    "slig_barracks"
+                ]
+            }
+        ]
+    },
+    "tab_Slig Barracks Ender": {
+        "type": "dock",
+        "content": [
+            {
+                "type": "map",
+                "maps": [
+                    "slig_barracks_ender"
+                ]
+            }
+        ]
+    },
+    "tab_FeeCo Depot Ender": {
+        "type": "dock",
+        "content": [
+            {
+                "type": "map",
+                "maps": [
+                    "feeco_depot_ender"
+                ]
+            }
+        ]
+    },
+    "tab_Soulstorm Brewery": {
+        "type": "dock",
+        "content": [
+            {
+                "type": "map",
+                "maps": [
+                    "soulstorm_brewery"
+                ]
+            }
+        ]
+    },
+    "tab_Soulstorm Brewery Ender": {
+        "type": "dock",
+        "content": [
+            {
+                "type": "map",
+                "maps": [
+                    "soulstorm_brewery_ender"
+                ]
+            }
+        ]
+    }
+}
