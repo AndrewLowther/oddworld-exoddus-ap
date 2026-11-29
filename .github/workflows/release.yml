@@ -2,11 +2,11 @@ name: Release APWorld
 
 on:
   push:
-    tags:
-      - "v*"          # runs when you push a tag like v0.1.0
+    branches:
+      - main
 
 permissions:
-  contents: write     # needed to create the release; nothing else
+  contents: write
 
 jobs:
   release:
