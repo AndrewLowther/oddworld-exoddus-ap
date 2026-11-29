@@ -2,6 +2,28 @@
 
 <!-- version list -->
 
+## v0.2.1 (2026-11-29)
+
+### Bug Fixes
+
+- **client**: Ignore a state file that is not valid JSON
+  ([`55f0225`](https://github.com/AndrewLowther/oddworld-exoddus-ap/commit/55f022560bf904106ed7fc6ea537312400b87187))
+
+### Chores
+
+- Adding a standalone publish command for releases
+  ([`4391345`](https://github.com/AndrewLowther/oddworld-exoddus-ap/commit/439134561414ec6de7ea945e64927ee52d01095b))
+
+- Correcting token name in yaml file
+  ([`b471a36`](https://github.com/AndrewLowther/oddworld-exoddus-ap/commit/b471a368864b17e20c6221cd3f1e31c7eaaefd05))
+
+- Getting semantic build to publish the release
+  ([`b9c5b67`](https://github.com/AndrewLowther/oddworld-exoddus-ap/commit/b9c5b6755e1f262f7a2adbfcc481e800fb80c36e))
+
+- Removing standalone publish step
+  ([`2654368`](https://github.com/AndrewLowther/oddworld-exoddus-ap/commit/265436882e51d6d01621d99c127a47e502a038e1))
+
+
 ## v0.2.0 (2026-11-29)
 
 ### Chores
