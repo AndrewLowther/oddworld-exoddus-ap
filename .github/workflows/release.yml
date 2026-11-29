@@ -21,7 +21,7 @@ jobs:
       - run: pip install python-semantic-release
       - name: Publish
         env:
-          GH_TOKEN: ${{ secrets.RELEASE_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: semantic-release -c releaserc.toml publish
   release:
     runs-on: ubuntu-latest
@@ -43,5 +43,5 @@ jobs:
       
       - name: Upload the build files to the release
         env:
-          GH_TOKEN: ${{ secrets.RELEASE_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: semantic-release -c releaserc.toml publish
