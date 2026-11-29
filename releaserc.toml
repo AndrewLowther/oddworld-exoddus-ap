@@ -1,0 +1,10 @@
+[semantic_release]
+tag_format = "v{version}"
+allow_zero_version = true
+major_on_zero = false
+dist_glob_patterns = ["dist/*"]
+version_variables = [
+    "apworld/oddworld_exoddus/archipelago.json:world_version",
+    "poptracker/oddworld_exoddus/manifest.json:package_version",
+]
+build_command = "bash tools/build_release.sh"

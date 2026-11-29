@@ -13,31 +13,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Check the tag matches the world version
-        run: |
-          TAG="${GITHUB_REF_NAME#v}"
-          WORLD=$(python -c "import json; print(json.load(open('apworld/oddworld_exoddus/archipelago.json'))['world_version'])")
-          echo "tag=$TAG world=$WORLD"
-          test "$TAG" = "$WORLD"
+      - run: pip install python-semantic-release
 
-      - name: Build the .apworld
-        run: |
-          cd apworld
-          zip -r ../oddworld_exoddus.apworld oddworld_exoddus \
-            -x "*/__pycache__/*" "*.pyc" "oddworld_exoddus/test/*"
-
-      - name: Create the release
-        uses: softprops/action-gh-release@v2
-        with:
-          files: oddworld_exoddus.apworld
-          generate_release_notes: true
-      
-      - name: Build the tracker zip
-        run: |
-          cd tracker/oddworld_exoddus
-          zip -r ../../oddworld_exoddus_tracker.zip . -x "*.xcf"
+      - name: Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: semantic-release -c releaserc.toml version
