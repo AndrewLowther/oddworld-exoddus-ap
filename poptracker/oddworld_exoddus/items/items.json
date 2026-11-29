@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Mudokons Required",
+        "type": "static",
+        "img": "images/items/saved.png",
+        "codes": "goal",
+        "overlay_background": "#000000",
+        "overlay_color": "#ffffff",
+        "overlay_font_size": 16,
+        "overlay_align": "center"
+    },
+    {
+        "name": "Mudokons Rescued",
+        "type": "consumable",
+        "img": "images/items/saved.png",
+        "codes": "saved",
+        "overlay_background": "#000000",
+        "overlay_color": "#ffffff",
+        "overlay_font_size": 16,
+        "overlay_align": "center",
+        "min_quantity": 0,
+        "max_quantity": 300,
+        "increment": 1,
+        "decrement": 1
+    }
+]
