@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v0.3.0 (2026-11-30)
+
+### Features
+
+- **client**: Adding archiver for level select on a new seed
+  ([`f004b49`](https://github.com/AndrewLowther/oddworld-exoddus-ap/commit/f004b496ed5f57d231b344ff9fb670e84c38887d))
+
+
 ## v0.2.1 (2026-11-29)
 
 ### Bug Fixes
