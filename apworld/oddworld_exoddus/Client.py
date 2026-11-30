@@ -13,6 +13,7 @@ LOG_FILE = "archipelago_events.jsonl"
 STATE_FILE = "oddworld_exoddus_state.json"
 EVENTS_FILE = "archipelago_events.txt"
 UNLOCKS_FILE = "archipelago_unlocks.txt"
+VISITED_FILE = "archipelago_visited.txt"
 
 def load_state(path: str) -> dict | None:
     try:
@@ -23,9 +24,6 @@ def load_state(path: str) -> dict | None:
     return data if isinstance(data, dict) else None
 
 def save_state(path: str, state: dict) -> None:
-    """
-    Save the current game state
-    """
     with open(path + ".tmp", "w", encoding="utf-8") as file:
         json.dump(state, file)
     os.replace(path + ".tmp", path)
@@ -42,7 +40,7 @@ def is_new_playthrough(saved: dict | None, seed: str, slot: str) -> bool:
         return True
     return False
 
-def start_playthrough(log_path: str,state_path: str, events_path: str, unlocks_path: str, seed: str, slot: str) -> dict:
+def start_playthrough(log_path: str,state_path: str, events_path: str, unlocks_path: str, visited_path: str, seed: str, slot: str) -> dict:
     """
     Start a new playthrough by initializing the state and log
     Move an old state if needs be
@@ -55,6 +53,8 @@ def start_playthrough(log_path: str,state_path: str, events_path: str, unlocks_p
             os.replace(events_path, events_path + "." + time.strftime("%Y%m%d-%H%M%S"))
         if os.path.exists(unlocks_path):
             os.replace(unlocks_path, unlocks_path + "." + time.strftime("%Y%m%d-%H%M%S"))
+        if os.path.exists(visited_path):
+            os.replace(visited_path, visited_path + "." + time.strftime("%Y%m%d-%H%M%S"))
     except OSError:
         log_start = os.path.getsize(log_path)
 
@@ -159,7 +159,8 @@ class OddworldExoddusContext(CommonContext):
                     GAME_PATH + LOG_FILE, 
                     GAME_PATH + STATE_FILE, 
                     GAME_PATH + EVENTS_FILE, 
-                    GAME_PATH + UNLOCKS_FILE, 
+                    GAME_PATH + UNLOCKS_FILE,
+                    GAME_PATH + VISITED_FILE,
                     self.server_seed_name, 
                     self.auth
                 )
