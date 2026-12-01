@@ -65,10 +65,12 @@ class OddworldExoddusWorld(World):
 
         location_count: int = len(main_path_mudokon_locations)
 
-        item_pool += [
-            self.create_item(name)
-            for name in unlockable_item_data_table.keys()
-        ]
+        # Only generate keys if the option is enabled
+        if self.options.level_keys:
+            item_pool += [
+                self.create_item(name)
+                for name in unlockable_item_data_table.keys()
+            ]
 
         real_total_mudokons: int = min(self.options.mudokons_to_save.value, location_count - len(item_pool))
         self.mudokons_required = int(real_total_mudokons * (self.options.mudokons_required_percentage.value / 100))

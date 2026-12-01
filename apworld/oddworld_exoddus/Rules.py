@@ -30,9 +30,10 @@ def region_connection_rule(state: CollectionState, world: "OddworldExoddusWorld"
             return False
 
     # Check if the access key exists
-    access_key = region_data_table[dest_region].access_key
-    if access_key and not state.has(access_key, world.player):
-        return False
+    if world.options.level_keys:
+        access_key = region_data_table[dest_region].access_key
+        if access_key and not state.has(access_key, world.player):
+            return False
 
     # Check the Mudokon goal requirement
     if region_data_table[dest_region].needs_mudokons:

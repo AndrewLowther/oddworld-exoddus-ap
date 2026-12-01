@@ -16,7 +16,6 @@ collectible_item_data_table: Dict[str, OddworldExoddusItemData] = {
     ItemName.paramite_pie: OddworldExoddusItemData(oddworld_exoddus_base_id + 2, ItemClassification.filler)
 }
 
-# TBD
 unlockable_item_data_table: Dict[str, OddworldExoddusItemData] = {
     ItemName.mudanchee_key: OddworldExoddusItemData(oddworld_exoddus_base_id + 3, ItemClassification.progression),
     ItemName.mudomo_key: OddworldExoddusItemData(oddworld_exoddus_base_id + 4, ItemClassification.progression),
