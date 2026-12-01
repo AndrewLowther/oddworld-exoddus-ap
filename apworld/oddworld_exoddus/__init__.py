@@ -109,5 +109,6 @@ class OddworldExoddusWorld(World):
         return {
             "death_link": self.options.death_link.value,
             "death_link_amnesty": self.options.death_link_amnesty.value,
-            "mudokons_required": self.mudokons_required
+            "mudokons_required": self.mudokons_required,
+            "level_keys": self.options.level_keys
         }
