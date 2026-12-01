@@ -6,6 +6,15 @@ local total = 0
 
 local MUDOKON_ITEM = "Mudokon"
 
+local KEY_ITEMS = {
+    ["Mudanchee Vault Key"] = "mcv_pass",
+    ["Mudomo Vault Key"] = "mv_pass",
+    ["FeeCo Depot Key"] = "fd_pass",
+    ["Slig Barracks Key"] = "ba_pass",
+    ["Bonewerkz Key"] = "bw_pass",
+    ["Soulstorm Brewery Key"] = "br_pass",
+}
+
 local function truthy(value)
     return value == true or (type(value) == "number" and value ~= 0)
 end
@@ -41,6 +50,7 @@ local function on_clear(slot_data)
     counted, found, total = {}, 0, 0
     required = 0
     reset_sections()
+    for _, code in pairs(KEY_ITEMS) do set_active(code, false) end
     local saved = object("saved")
     if saved then
         saved.AcquiredCount = 0
@@ -51,6 +61,8 @@ local function on_clear(slot_data)
 end
 
 local function on_item(index, item_id, item_name, player_number)
+    local key = KEY_ITEMS[item_name]
+        if key then set_active(key, true) end
     if item_name == MUDOKON_ITEM then
         local saved = object("saved")
         if saved then

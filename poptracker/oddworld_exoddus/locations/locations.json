@@ -137,7 +137,7 @@
     },
     {
         "name": "Mudomo Vault/Path 14",
-        "access_rules": [],
+        "access_rules": ["mv_pass"],
         "map_locations": [
             {
                 "map": "mudomo_vault",
@@ -154,7 +154,7 @@
     },
     {
         "name": "Mudomo Vault/Path 15",
-        "access_rules": [],
+        "access_rules": ["mv_pass"],
         "map_locations": [
             {
                 "map": "mudomo_vault",
@@ -171,7 +171,7 @@
     },
     {
         "name": "Mudanchee Vault/Path 7",
-        "access_rules": [],
+        "access_rules": ["mcv_pass"],
         "map_locations": [
             {
                 "map": "mudanchee_vault",
@@ -188,7 +188,7 @@
     },
     {
         "name": "Mudanchee Vault/Path 2",
-        "access_rules": [],
+        "access_rules": ["mcv_pass"],
         "map_locations": [
             {
                 "map": "mudanchee_vault",
@@ -205,7 +205,7 @@
     },
     {
         "name": "Mudanchee Vault/Path 8",
-        "access_rules": [],
+        "access_rules": ["mcv_pass"],
         "map_locations": [
             {
                 "map": "mudanchee_vault",
@@ -222,7 +222,7 @@
     },
     {
         "name": "Mudanchee Vault Ender/Path 11",
-        "access_rules": [],
+        "access_rules": ["mcv_pass"],
         "map_locations": [
             {
                 "map": "mudanchee_vault_ender",
@@ -256,7 +256,7 @@
     },
     {
         "name": "FeeCo Depot/Path 1",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass"],
         "map_locations": [
             {
                 "map": "feeco_depot",
@@ -273,7 +273,7 @@
     },
     {
         "name": "FeeCo Depot/Path 4",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass"],
         "map_locations": [
             {
                 "map": "feeco_depot",
@@ -290,7 +290,7 @@
     },
     {
         "name": "Bonewerkz/Path 7",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "bw_pass"],
         "map_locations": [
             {
                 "map": "bonewerkz",
@@ -307,7 +307,7 @@
     },
     {
         "name": "Bonewerkz/Path 3",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "bw_pass"],
         "map_locations": [
             {
                 "map": "bonewerkz",
@@ -324,7 +324,7 @@
     },
     {
         "name": "Bonewerkz/Path 4",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "bw_pass"],
         "map_locations": [
             {
                 "map": "bonewerkz",
@@ -341,7 +341,7 @@
     },
     {
         "name": "Bonewerkz Ender/Path 12",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "bw_pass"],
         "map_locations": [
             {
                 "map": "bonewerkz_ender",
@@ -358,7 +358,7 @@
     },
     {
         "name": "Slig Barracks/Path 13",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "ba_pass"],
         "map_locations": [
             {
                 "map": "slig_barracks",
@@ -375,7 +375,7 @@
     },
     {
         "name": "Slig Barracks/Path 10",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "ba_pass"],
         "map_locations": [
             {
                 "map": "slig_barracks",
@@ -392,7 +392,7 @@
     },
     {
         "name": "Slig Barracks/Path 5",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "ba_pass"],
         "map_locations": [
             {
                 "map": "slig_barracks",
@@ -409,7 +409,7 @@
     },
     {
         "name": "Slig Barracks/Path 15",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "ba_pass"],
         "map_locations": [
             {
                 "map": "slig_barracks",
@@ -426,7 +426,7 @@
     },
     {
         "name": "Slig Barracks/Path 9",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "ba_pass"],
         "map_locations": [
             {
                 "map": "slig_barracks",
@@ -443,7 +443,7 @@
     },
     {
         "name": "Slig Barracks/Path 14",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "ba_pass"],
         "map_locations": [
             {
                 "map": "slig_barracks",
@@ -460,7 +460,7 @@
     },
     {
         "name": "Slig Barracks Ender/Path 16",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "ba_pass"],
         "map_locations": [
             {
                 "map": "slig_barracks_ender",
@@ -477,7 +477,7 @@
     },
     {
         "name": "FeeCo Depot Ender/Path 14",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "ba_pass"],
         "map_locations": [
             {
                 "map": "feeco_depot_ender",
@@ -494,7 +494,7 @@
     },
     {
         "name": "FeeCo Depot/Path 2",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass"],
         "map_locations": [
             {
                 "map": "feeco_depot",
@@ -511,7 +511,7 @@
     },
     {
         "name": "FeeCo Depot/Path 5",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass"],
         "map_locations": [
             {
                 "map": "feeco_depot",
@@ -528,7 +528,7 @@
     },
     {
         "name": "Soulstorm Brewery/Path 12",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "br_pass", "ba_pass", "bw_pass"],
         "map_locations": [
             {
                 "map": "soulstorm_brewery",
@@ -545,7 +545,7 @@
     },
     {
         "name": "Soulstorm Brewery/Path 18",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "br_pass", "ba_pass", "bw_pass"],
         "map_locations": [
             {
                 "map": "soulstorm_brewery",
@@ -562,7 +562,7 @@
     },
     {
         "name": "Soulstorm Brewery/Path 19",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "br_pass", "ba_pass", "bw_pass"],
         "map_locations": [
             {
                 "map": "soulstorm_brewery",
@@ -579,7 +579,7 @@
     },
     {
         "name": "Soulstorm Brewery/Path 2",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "br_pass", "ba_pass", "bw_pass"],
         "map_locations": [
             {
                 "map": "soulstorm_brewery",
@@ -596,7 +596,7 @@
     },
     {
         "name": "Soulstorm Brewery/Path 1",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "br_pass", "ba_pass", "bw_pass"],
         "map_locations": [
             {
                 "map": "soulstorm_brewery",
@@ -613,7 +613,7 @@
     },
     {
         "name": "Soulstorm Brewery/Path 14",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "br_pass", "ba_pass", "bw_pass"],
         "map_locations": [
             {
                 "map": "soulstorm_brewery",
@@ -630,7 +630,7 @@
     },
     {
         "name": "Soulstorm Brewery/Path 3",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "br_pass", "ba_pass", "bw_pass"],
         "map_locations": [
             {
                 "map": "soulstorm_brewery",
@@ -647,7 +647,7 @@
     },
     {
         "name": "Soulstorm Brewery/Path 17",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "br_pass", "ba_pass", "bw_pass"],
         "map_locations": [
             {
                 "map": "soulstorm_brewery",
@@ -664,7 +664,7 @@
     },
     {
         "name": "Soulstorm Brewery/Path 21",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "br_pass", "ba_pass", "bw_pass"],
         "map_locations": [
             {
                 "map": "soulstorm_brewery",
@@ -681,7 +681,7 @@
     },
     {
         "name": "Soulstorm Brewery/Path 6",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "br_pass", "ba_pass", "bw_pass"],
         "map_locations": [
             {
                 "map": "soulstorm_brewery",
@@ -698,7 +698,7 @@
     },
     {
         "name": "Soulstorm Brewery/Path 5",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "br_pass", "ba_pass", "bw_pass"],
         "map_locations": [
             {
                 "map": "soulstorm_brewery",
@@ -715,7 +715,7 @@
     },
     {
         "name": "Soulstorm Brewery/Path 10",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "br_pass", "ba_pass", "bw_pass"],
         "map_locations": [
             {
                 "map": "soulstorm_brewery",
@@ -732,7 +732,7 @@
     },
     {
         "name": "Soulstorm Brewery/Path 9",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "br_pass", "ba_pass", "bw_pass"],
         "map_locations": [
             {
                 "map": "soulstorm_brewery",
@@ -749,7 +749,7 @@
     },
     {
         "name": "Soulstorm Brewery/Path 11",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "br_pass", "ba_pass", "bw_pass"],
         "map_locations": [
             {
                 "map": "soulstorm_brewery",
@@ -766,7 +766,7 @@
     },
     {
         "name": "Soulstorm Brewery/Path 20",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "br_pass", "ba_pass", "bw_pass"],
         "map_locations": [
             {
                 "map": "soulstorm_brewery",
@@ -783,7 +783,7 @@
     },
     {
         "name": "Soulstorm Brewery/Path 15",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "br_pass", "ba_pass", "bw_pass"],
         "map_locations": [
             {
                 "map": "soulstorm_brewery",
@@ -800,7 +800,7 @@
     },
     {
         "name": "Soulstorm Brewery/Path 4",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "br_pass", "ba_pass", "bw_pass"],
         "map_locations": [
             {
                 "map": "soulstorm_brewery",
@@ -817,7 +817,7 @@
     },
     {
         "name": "Soulstorm Brewery Ender/Path 1",
-        "access_rules": [],
+        "access_rules": ["mv_pass", "mcv_pass", "fd_pass", "br_pass", "ba_pass", "bw_pass"],
         "map_locations": [
             {
                 "map": "soulstorm_brewery_ender",
