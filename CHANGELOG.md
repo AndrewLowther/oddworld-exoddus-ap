@@ -2,6 +2,20 @@
 
 <!-- version list -->
 
+## v0.4.0 (2026-12-02)
+
+### Features
+
+- **client**: Adding level key items into the list
+  ([`3736462`](https://github.com/AndrewLowther/oddworld-exoddus-ap/commit/37364622e5f7254c17c111de82e2831ede355d83))
+
+- **client**: Write level keys for the game to check against
+  ([`19ca458`](https://github.com/AndrewLowther/oddworld-exoddus-ap/commit/19ca45801ac4f8d8855aed795cd838e734678635))
+
+- **tracker**: Add icons for each level key required
+  ([`3736462`](https://github.com/AndrewLowther/oddworld-exoddus-ap/commit/37364622e5f7254c17c111de82e2831ede355d83))
+
+
 ## v0.3.0 (2026-11-30)
 
 ### Features
