@@ -1,4 +1,4 @@
-from Options import DeathLink, OptionGroup, PerGameCommonOptions, Range
+from Options import DeathLink, OptionGroup, PerGameCommonOptions, Range, Toggle
 from dataclasses import dataclass
 
 class DeathLinkAmnesty(Range):
@@ -28,7 +28,16 @@ class MudokonsRequiredPercentage(Range):
     range_end = 100
     default = 80
 
+class LevelKeys(Toggle):
+    """
+    Whether level keys are required, e.g. Mudanchee Vault Key, Mudomo Vault Key
+    """
+    display_name = "Level Keys"
+
 oddworld_exoddus_options_groups = [
+    OptionGroup("General Options", [
+        LevelKeys,
+    ]),
     OptionGroup("Goal Options", [
         TotalMudokons,
         MudokonsRequiredPercentage
@@ -39,6 +48,8 @@ oddworld_exoddus_options_groups = [
 class OddworldExoddusOptions(PerGameCommonOptions):
     death_link: DeathLink
     death_link_amnesty: DeathLinkAmnesty
+
+    level_keys: LevelKeys
   
     mudokons_to_save: TotalMudokons
     mudokons_required_percentage: MudokonsRequiredPercentage

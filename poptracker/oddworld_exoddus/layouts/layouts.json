@@ -9,7 +9,13 @@
                 "item_margin": "3,3",
                 "rows": [
                     [
-                        "goal"
+                        "goal",
+                        "mv_pass",
+                        "mcv_pass",
+                        "fd_pass",
+                        "ba_pass",
+                        "bw_pass",
+                        "br_pass"
                     ]
                 ]
             }

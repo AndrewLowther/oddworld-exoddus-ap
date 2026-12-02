@@ -22,5 +22,41 @@
         "max_quantity": 300,
         "increment": 1,
         "decrement": 1
+    },
+    {
+        "name": "Mudanchee Vault Key",
+        "type": "toggle",
+        "img": "images/items/mcv_pass.png",
+        "codes": "mcv_pass"
+    },
+    {
+        "name": "Mudomo Vault Key",
+        "type": "toggle",
+        "img": "images/items/mv_pass.png",
+        "codes": "mv_pass"
+    },
+    {
+        "name": "FeeCo Depot Key",
+        "type": "toggle",
+        "img": "images/items/fd_pass.png",
+        "codes": "fd_pass"
+    },
+    {
+        "name": "Slig Barracks Key",
+        "type": "toggle",
+        "img": "images/items/ba_pass.png",
+        "codes": "ba_pass"
+    },
+    {
+        "name": "Bonewerkz Key",
+        "type": "toggle",
+        "img": "images/items/bw_pass.png",
+        "codes": "bw_pass"
+    },
+    {
+        "name": "Soulstorm Brewery Key",
+        "type": "toggle",
+        "img": "images/items/br_pass.png",
+        "codes": "br_pass"
     }
 ]

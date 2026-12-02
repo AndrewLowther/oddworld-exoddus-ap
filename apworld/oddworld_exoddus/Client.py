@@ -135,6 +135,7 @@ class OddworldExoddusContext(CommonContext):
         self.death_count: int = 0
         self.ignore_deaths_until: float = 0
         self.mudokons_required: int = 60
+        self.level_keys: bool = False
 
     async def server_auth(self, password_requested: bool = False):
         if password_requested and not self.password:
@@ -172,6 +173,7 @@ class OddworldExoddusContext(CommonContext):
 
             slot_data = args.get("slot_data", {})
             self.mudokons_required = slot_data.get("mudokons_required", 60)
+            self.level_keys = bool(slot_data.get("level_keys", False))
             self.deathlink = bool(slot_data.get("death_link", False))
             self.deathlink_amnesty = slot_data.get("death_link_amnesty", 1)
             self.spawn_task(self.update_death_link(self.deathlink))
@@ -189,6 +191,7 @@ class OddworldExoddusContext(CommonContext):
             # Add a mudokons required value into the file at the beginning
             names = [self.item_names.lookup_in_slot(item.item) for item in self.items_received]
             names.insert(0, f"mudokons_required={self.mudokons_required}")
+            names.insert(0, f"level_keys={1 if self.level_keys else 0}")
             write_unlocks(GAME_PATH + UNLOCKS_FILE, names)
 
     def on_deathlink(self, data):

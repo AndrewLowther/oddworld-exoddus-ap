@@ -1,3 +1,12 @@
+KEY_CODES = {
+    "Mudanchee Vault Key": "mv_pass", 
+    "Mudomo Vault Key": "mcv_pass", 
+    "FeeCo Depot Key": "fd_pass", 
+    "Slig Barracks Key": "ba_pass", 
+    "Bonewerkz Key": "bw_pass",
+    "Soulstorm Brewery Key": "br_pass",
+}
+
 LOC = {
     [16847720] = "Necrum Mines/Path 1",
     [16848656] = "Necrum Mines/Path 1",
