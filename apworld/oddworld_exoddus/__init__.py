@@ -1,7 +1,6 @@
 from BaseClasses import ItemClassification, Region, Tutorial
 from typing import Dict, List, Tuple, ClassVar
 from worlds.AutoWorld import WebWorld, World
-from worlds.oddworld_exoddus.Locations import location_table
 
 from . import components
 from .Options import oddworld_exoddus_options_groups, OddworldExoddusOptions
@@ -9,7 +8,7 @@ from .settings_group import OddworldExoddusSettings
 from .Regions import region_data_table
 from .Items import OddworldExoddusItem, item_data_table, item_table, unlockable_item_data_table
 from .Names import ItemName
-from .Locations import main_path_mudokon_locations
+from .Locations import main_path_mudokon_locations, location_table
 
 class OddworldExoddusWebWorld(WebWorld):
     theme = "stone"
