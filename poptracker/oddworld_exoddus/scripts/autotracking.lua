@@ -6,21 +6,19 @@ local total = 0
 
 local MUDOKON_ITEM = "Mudokon"
 
-local KEY_ITEMS = {
-    ["Mudanchee Vault Key"] = "mcv_pass",
-    ["Mudomo Vault Key"] = "mv_pass",
-    ["FeeCo Depot Key"] = "fd_pass",
-    ["Slig Barracks Key"] = "ba_pass",
-    ["Bonewerkz Key"] = "bw_pass",
-    ["Soulstorm Brewery Key"] = "br_pass",
-}
-
 local function truthy(value)
     return value == true or (type(value) == "number" and value ~= 0)
 end
 
 local function object(code)
     return Tracker:FindObjectForCode(code)
+end
+
+local function set_active(code, active)
+    local o = object(code)
+    if o then
+        o.Active = active
+    end
 end
 
 local function show_goal()
@@ -38,7 +36,7 @@ local function reset_sections()
     for _, group in pairs(LOC) do
         if not seen[group] then
             seen[group] = true
-            local section = object("@" .. group .. "/Mudokons")
+            local section = object("@" .. group)
             if section then
                 section.AvailableChestCount = section.ChestCount
             end
@@ -46,22 +44,27 @@ local function reset_sections()
     end
 end
 
+
+
 local function on_clear(slot_data)
     counted, found, total = {}, 0, 0
     required = 0
     reset_sections()
-    for _, code in pairs(KEY_ITEMS) do set_active(code, false) end
+    for _, code in pairs(KEY_CODES) do set_active(code, false) end
     local saved = object("saved")
     if saved then
         saved.AcquiredCount = 0
     end
     slot_data = type(slot_data) == "table" and slot_data or {}
     required = tonumber(slot_data.mudokons_required) or 0
+    if slot_data.possession_checks ~= nil then
+        set_active("opt_possessions", truthy(slot_data.possession_checks))
+    end
     show_goal()
 end
 
 local function on_item(index, item_id, item_name, player_number)
-    local key = KEY_ITEMS[item_name]
+    local key = KEY_CODES[item_name]
         if key then set_active(key, true) end
     if item_name == MUDOKON_ITEM then
         local saved = object("saved")
@@ -81,7 +84,7 @@ local function on_location(location_id, location_name)
         print("unknown location", location_id, location_name)
         return
     end
-    local section = object("@" .. group .. "/Mudokons")
+    local section = object("@" .. group)
     if not section then
         print("no section for", group)
         return
