@@ -2,6 +2,17 @@
 
 <!-- version list -->
 
+## v0.5.0 (2026-12-07)
+
+### Features
+
+- **client**: Adding possessions as checks
+  ([`9cc7425`](https://github.com/AndrewLowther/oddworld-exoddus-ap/commit/9cc7425a9aa1534a8b0a1c227761a9ddd148e7a7))
+
+- **tracker**: Adding support for possession item
+  ([`54338a2`](https://github.com/AndrewLowther/oddworld-exoddus-ap/commit/54338a28167e5ce33635d77247d1afe24d90bfd4))
+
+
 ## v0.4.0 (2026-12-02)
 
 ### Features
