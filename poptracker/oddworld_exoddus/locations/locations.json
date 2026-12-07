@@ -943,19 +943,7 @@
                 "item_count": 1
             },
             {
-                "name": "Path 8",
-                "item_count": 1
-            },
-            {
-                "name": "Path 9",
-                "item_count": 2
-            },
-            {
                 "name": "Path 10",
-                "item_count": 1
-            },
-            {
-                "name": "Path 12",
                 "item_count": 1
             }
         ]
@@ -979,10 +967,6 @@
                 "item_count": 1
             },
             {
-                "name": "Path 2",
-                "item_count": 1
-            },
-            {
                 "name": "Path 3",
                 "item_count": 1
             },
@@ -992,10 +976,6 @@
             },
             {
                 "name": "Path 5",
-                "item_count": 1
-            },
-            {
-                "name": "Path 6",
                 "item_count": 1
             },
             {
@@ -1073,14 +1053,6 @@
             {
                 "name": "Path 10",
                 "item_count": 1
-            },
-            {
-                "name": "Path 12",
-                "item_count": 1
-            },
-            {
-                "name": "Path 14",
-                "item_count": 1
             }
         ]
     },
@@ -1143,10 +1115,6 @@
                 "item_count": 1
             },
             {
-                "name": "Path 4",
-                "item_count": 3
-            },
-            {
                 "name": "Path 5",
                 "item_count": 1
             },
@@ -1205,10 +1173,6 @@
             {
                 "name": "Path 9",
                 "item_count": 2
-            },
-            {
-                "name": "Path 13",
-                "item_count": 2
             }
         ]
     },
@@ -1243,14 +1207,6 @@
                 "item_count": 2
             },
             {
-                "name": "Path 7",
-                "item_count": 2
-            },
-            {
-                "name": "Path 8",
-                "item_count": 1
-            },
-            {
                 "name": "Path 9",
                 "item_count": 1
             },
@@ -1280,18 +1236,6 @@
             },
             {
                 "name": "Path 19",
-                "item_count": 1
-            },
-            {
-                "name": "Path 26",
-                "item_count": 1
-            },
-            {
-                "name": "Path 27",
-                "item_count": 1
-            },
-            {
-                "name": "Path 28",
                 "item_count": 1
             }
         ]

@@ -24,7 +24,7 @@ possession_type_ids = {
 def build_possession_location_id(level, path, kind) -> int:
     return possession_base_id | (possession_type_ids[kind] << 16) | (level << 8) | path
 
-# List of possessable enemies on screens without security orbs
+# Main path possessions with no restriction (no security orb on every enemy's camera).
 # One check per (level, path, enemy type). Ids are (1 << 32) | (type << 16) | (level << 8) | path:
 # type ids: slig 1, flying_slig 2, crawling_slig 3, glukkon 4, paramite 5, scrab 6.
 main_path_enemy_possession_list: Dict[str, OddworldExoddusLocationData] = {
@@ -33,17 +33,11 @@ main_path_enemy_possession_list: Dict[str, OddworldExoddusLocationData] = {
     "Necrum Mines - Path 2 - Possess Flying Slig": OddworldExoddusLocationData(RegionName.necrum_mines, 4295098626),
     "Necrum Mines - Path 4 - Possess Slig": OddworldExoddusLocationData(RegionName.necrum_mines, 4295033092),
     "Necrum Mines - Path 5 - Possess Slig": OddworldExoddusLocationData(RegionName.necrum_mines, 4295033093),
-    "Necrum Mines - Path 8 - Possess Slig": OddworldExoddusLocationData(RegionName.necrum_mines, 4295033096),
-    "Necrum Mines - Path 9 - Possess Slig": OddworldExoddusLocationData(RegionName.necrum_mines, 4295033097),
-    "Necrum Mines - Path 9 - Possess Flying Slig": OddworldExoddusLocationData(RegionName.necrum_mines, 4295098633),
     "Necrum Mines - Path 10 - Possess Slig": OddworldExoddusLocationData(RegionName.necrum_mines, 4295033098),
-    "Necrum Mines - Path 12 - Possess Slig": OddworldExoddusLocationData(RegionName.necrum_mines, 4295033100),
     "Mudomo Vault - Path 1 - Possess Paramite": OddworldExoddusLocationData(RegionName.mudomo_vault, 4295295745),
-    "Mudomo Vault - Path 2 - Possess Paramite": OddworldExoddusLocationData(RegionName.mudomo_vault, 4295295746),
     "Mudomo Vault - Path 3 - Possess Paramite": OddworldExoddusLocationData(RegionName.mudomo_vault, 4295295747),
     "Mudomo Vault - Path 4 - Possess Paramite": OddworldExoddusLocationData(RegionName.mudomo_vault, 4295295748),
     "Mudomo Vault - Path 5 - Possess Paramite": OddworldExoddusLocationData(RegionName.mudomo_vault, 4295295749),
-    "Mudomo Vault - Path 6 - Possess Paramite": OddworldExoddusLocationData(RegionName.mudomo_vault, 4295295750),
     "Mudomo Vault - Path 7 - Possess Paramite": OddworldExoddusLocationData(RegionName.mudomo_vault, 4295295751),
     "Mudomo Vault - Path 9 - Possess Paramite": OddworldExoddusLocationData(RegionName.mudomo_vault, 4295295753),
     "Mudomo Vault - Path 10 - Possess Paramite": OddworldExoddusLocationData(RegionName.mudomo_vault, 4295295754),
@@ -59,8 +53,6 @@ main_path_enemy_possession_list: Dict[str, OddworldExoddusLocationData] = {
     "Mudanchee Vault - Path 8 - Possess Scrab": OddworldExoddusLocationData(RegionName.mudanchee_vault, 4295361544),
     "Mudanchee Vault - Path 9 - Possess Scrab": OddworldExoddusLocationData(RegionName.mudanchee_vault, 4295361545),
     "Mudanchee Vault - Path 10 - Possess Slig": OddworldExoddusLocationData(RegionName.mudanchee_vault, 4295033866),
-    "Mudanchee Vault - Path 12 - Possess Scrab": OddworldExoddusLocationData(RegionName.mudanchee_vault, 4295361548),
-    "Mudanchee Vault - Path 14 - Possess Scrab": OddworldExoddusLocationData(RegionName.mudanchee_vault, 4295361550),
     "FeeCo Depot - Path 1 - Possess Slig": OddworldExoddusLocationData(RegionName.feeco_depot, 4295034113),
     "FeeCo Depot - Path 2 - Possess Slig": OddworldExoddusLocationData(RegionName.feeco_depot, 4295034114),
     "FeeCo Depot - Path 3 - Possess Slig": OddworldExoddusLocationData(RegionName.feeco_depot, 4295034115),
@@ -68,9 +60,6 @@ main_path_enemy_possession_list: Dict[str, OddworldExoddusLocationData] = {
     "FeeCo Depot - Path 7 - Possess Flying Slig": OddworldExoddusLocationData(RegionName.feeco_depot, 4295099655),
     "FeeCo Depot - Path 11 - Possess Glukkon": OddworldExoddusLocationData(RegionName.feeco_depot, 4295230731),
     "Slig Barracks - Path 1 - Possess Flying Slig": OddworldExoddusLocationData(RegionName.slig_barracks, 4295099905),
-    "Slig Barracks - Path 4 - Possess Slig": OddworldExoddusLocationData(RegionName.slig_barracks, 4295034372),
-    "Slig Barracks - Path 4 - Possess Flying Slig": OddworldExoddusLocationData(RegionName.slig_barracks, 4295099908),
-    "Slig Barracks - Path 4 - Possess Crawling Slig": OddworldExoddusLocationData(RegionName.slig_barracks, 4295165444),
     "Slig Barracks - Path 5 - Possess Slig": OddworldExoddusLocationData(RegionName.slig_barracks, 4295034373),
     "Slig Barracks - Path 7 - Possess Slig": OddworldExoddusLocationData(RegionName.slig_barracks, 4295034375),
     "Slig Barracks - Path 7 - Possess Flying Slig": OddworldExoddusLocationData(RegionName.slig_barracks, 4295099911),
@@ -85,17 +74,12 @@ main_path_enemy_possession_list: Dict[str, OddworldExoddusLocationData] = {
     "Bonewerkz - Path 7 - Possess Slig": OddworldExoddusLocationData(RegionName.bonewerkz, 4295034887),
     "Bonewerkz - Path 9 - Possess Slig": OddworldExoddusLocationData(RegionName.bonewerkz, 4295034889),
     "Bonewerkz - Path 9 - Possess Glukkon": OddworldExoddusLocationData(RegionName.bonewerkz, 4295231497),
-    "Bonewerkz - Path 13 - Possess Slig": OddworldExoddusLocationData(RegionName.bonewerkz, 4295034893),
-    "Bonewerkz - Path 13 - Possess Glukkon": OddworldExoddusLocationData(RegionName.bonewerkz, 4295231501),
     "Soulstorm Brewery - Path 1 - Possess Slig": OddworldExoddusLocationData(RegionName.soulstorm_brewery, 4295035137),
     "Soulstorm Brewery - Path 1 - Possess Glukkon": OddworldExoddusLocationData(RegionName.soulstorm_brewery, 4295231745),
     "Soulstorm Brewery - Path 2 - Possess Flying Slig": OddworldExoddusLocationData(RegionName.soulstorm_brewery, 4295100674),
     "Soulstorm Brewery - Path 3 - Possess Flying Slig": OddworldExoddusLocationData(RegionName.soulstorm_brewery, 4295100675),
     "Soulstorm Brewery - Path 4 - Possess Slig": OddworldExoddusLocationData(RegionName.soulstorm_brewery, 4295035140),
     "Soulstorm Brewery - Path 4 - Possess Glukkon": OddworldExoddusLocationData(RegionName.soulstorm_brewery, 4295231748),
-    "Soulstorm Brewery - Path 7 - Possess Slig": OddworldExoddusLocationData(RegionName.soulstorm_brewery, 4295035143),
-    "Soulstorm Brewery - Path 7 - Possess Glukkon": OddworldExoddusLocationData(RegionName.soulstorm_brewery, 4295231751),
-    "Soulstorm Brewery - Path 8 - Possess Flying Slig": OddworldExoddusLocationData(RegionName.soulstorm_brewery, 4295100680),
     "Soulstorm Brewery - Path 9 - Possess Flying Slig": OddworldExoddusLocationData(RegionName.soulstorm_brewery, 4295100681),
     "Soulstorm Brewery - Path 10 - Possess Slig": OddworldExoddusLocationData(RegionName.soulstorm_brewery, 4295035146),
     "Soulstorm Brewery - Path 11 - Possess Slig": OddworldExoddusLocationData(RegionName.soulstorm_brewery, 4295035147),
@@ -106,10 +90,7 @@ main_path_enemy_possession_list: Dict[str, OddworldExoddusLocationData] = {
     "Soulstorm Brewery - Path 17 - Possess Glukkon": OddworldExoddusLocationData(RegionName.soulstorm_brewery, 4295231761),
     "Soulstorm Brewery - Path 18 - Possess Slig": OddworldExoddusLocationData(RegionName.soulstorm_brewery, 4295035154),
     "Soulstorm Brewery - Path 19 - Possess Slig": OddworldExoddusLocationData(RegionName.soulstorm_brewery, 4295035155),
-    "Soulstorm Brewery - Path 26 - Possess Slig": OddworldExoddusLocationData(RegionName.soulstorm_brewery, 4295035162),
-    "Soulstorm Brewery - Path 27 - Possess Slig": OddworldExoddusLocationData(RegionName.soulstorm_brewery, 4295035163),
-    "Soulstorm Brewery - Path 28 - Possess Slig": OddworldExoddusLocationData(RegionName.soulstorm_brewery, 4295035164),
-    "Soulstorm Brewery Ender - Path 1 - Possess Flying Slig": OddworldExoddusLocationData(RegionName.soulstorm_brewery_ender, 4295100929),
+    "Brewery Ender - Path 1 - Possess Flying Slig": OddworldExoddusLocationData(RegionName.soulstorm_brewery_ender, 4295100929),
 }
 
 main_path_mudokon_locations: Dict[str, OddworldExoddusLocationData] = {
