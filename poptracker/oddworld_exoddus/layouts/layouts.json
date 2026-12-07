@@ -9,10 +9,21 @@
                 "item_margin": "3,3",
                 "rows": [
                     [
-                        "goal",
-                        "mv_pass",
+                        "goal"
+                    ]
+                ]
+            },
+            {
+                "type": "itemgrid",
+                "item_size": "72,72",
+                "item_margin": "2,2",
+                "rows": [
+                    [
                         "mcv_pass",
-                        "fd_pass",
+                        "mv_pass",
+                        "fd_pass"
+                    ],
+                    [
                         "ba_pass",
                         "bw_pass",
                         "br_pass"

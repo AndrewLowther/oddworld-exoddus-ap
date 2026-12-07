@@ -1,3 +1,10 @@
 .venv
 build/
 __pycache__/
+
+# Build script files to ignore
+poptracker/oddworld_exoddus/layouts/layouts_base.json
+poptracker/oddworld_exoddus/locations/access_rules.py
+poptracker/oddworld_exoddus/locations/build_locations.py
+poptracker/oddworld_exoddus/locations/possessions.py
+poptracker/oddworld_exoddus/locations/archipelago_events_complete.jsonl

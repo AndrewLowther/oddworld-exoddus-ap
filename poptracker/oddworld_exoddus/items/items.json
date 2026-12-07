@@ -24,6 +24,12 @@
         "decrement": 1
     },
     {
+        "name": "Possession Checks",
+        "type": "toggle",
+        "codes": "opt_possessions",
+        "img": "images/items/possess.png"
+    },
+    {
         "name": "Mudanchee Vault Key",
         "type": "toggle",
         "img": "images/items/mcv_pass.png",

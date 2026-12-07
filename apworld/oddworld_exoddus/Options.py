@@ -34,9 +34,20 @@ class LevelKeys(Toggle):
     """
     display_name = "Level Keys"
 
+class PossessionChecks(Toggle):
+    """
+    Possessing each enemy type on a path counts as a check
+    e.g. 
+        Possessing a Slig in Necrum Mines Path 1
+        Possessing a Flying Slig in Necrum Mines Path 2
+    """
+    display_name = "Possession Checks"
+    default = False
+
 oddworld_exoddus_options_groups = [
-    OptionGroup("General Options", [
+    OptionGroup("Gameplay Options", [
         LevelKeys,
+        PossessionChecks,
     ]),
     OptionGroup("Goal Options", [
         TotalMudokons,
@@ -50,6 +61,8 @@ class OddworldExoddusOptions(PerGameCommonOptions):
     death_link_amnesty: DeathLinkAmnesty
 
     level_keys: LevelKeys
+
+    possession_checks: PossessionChecks
   
     mudokons_to_save: TotalMudokons
     mudokons_required_percentage: MudokonsRequiredPercentage
