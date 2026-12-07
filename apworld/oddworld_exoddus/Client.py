@@ -5,6 +5,7 @@ import os
 import time
 
 from . import OddworldExoddusWorld
+from .Locations import build_possession_location_id, main_path_enemy_possessions
 from CommonClient import CommonContext, get_base_parser, gui_enabled, server_loop
 from NetUtils import ClientStatus
 
@@ -86,12 +87,21 @@ def read_complete_lines(path: str, start: int = 0) -> tuple[list[str], int]:
     lines = complete.decode("utf-8", errors="replace").splitlines()
     return lines, start + len(complete)
 
-def locations_from_log(lines, missing_locations_table) -> set[int]:
+def locations_from_log(lines, missing_locations_table, possession_checks: bool = False) -> set[int]:
     """
     Check every location in the log against our table of items
+    If `possession_checks` is True, also check for possessions in the log.
     return a list to add to the set of items
     """
-    return {e.get("id") for e in events_from_lines(lines) if e.get("event") == "rescue" and e.get("id") in missing_locations_table}
+    locations = set()
+    for e in events_from_lines(lines):
+        if e.get("event") == "rescue" and e.get("id") in missing_locations_table:
+            locations.add(e.get("id"))
+        if possession_checks and e.get("event") == "possess":
+            loc_id = build_possession_location_id(e.get("level"), e.get("path"), e.get("type"))
+            if loc_id in missing_locations_table:
+                locations.add(loc_id)
+    return locations
 
 def write_unlocks(path: str, names: list[str]) -> None:
     """Replace the unlocks file with one line per received item, duplicates kept."""
@@ -136,6 +146,7 @@ class OddworldExoddusContext(CommonContext):
         self.ignore_deaths_until: float = 0
         self.mudokons_required: int = 60
         self.level_keys: bool = False
+        self.possession_checks: bool = False
 
     async def server_auth(self, password_requested: bool = False):
         if password_requested and not self.password:
@@ -166,17 +177,18 @@ class OddworldExoddusContext(CommonContext):
                     self.auth
                 )
 
-            # Read the item log from the start, compare against missing_locations
-            self.log_offset = state.get("log_start", 0)
-            read_log_lines, self.log_offset = read_complete_lines(GAME_PATH + LOG_FILE, self.log_offset)
-            found_locations = locations_from_log(read_log_lines, self.missing_locations)
-
             slot_data = args.get("slot_data", {})
             self.mudokons_required = slot_data.get("mudokons_required", 60)
             self.level_keys = bool(slot_data.get("level_keys", False))
+            self.possession_checks = bool(slot_data.get("possession_checks", False))
             self.deathlink = bool(slot_data.get("death_link", False))
             self.deathlink_amnesty = slot_data.get("death_link_amnesty", 1)
             self.spawn_task(self.update_death_link(self.deathlink))
+
+            # Read the item log from the start, compare against missing_locations
+            self.log_offset = state.get("log_start", 0)
+            read_log_lines, self.log_offset = read_complete_lines(GAME_PATH + LOG_FILE, self.log_offset)
+            found_locations = locations_from_log(read_log_lines, self.missing_locations, self.possession_checks)
 
             # Any found locations get sent as one batch of checks
             if len(found_locations):
@@ -216,6 +228,13 @@ class OddworldExoddusContext(CommonContext):
             if time.time() < self.ignore_deaths_until:
                 return
             await self.handle_death()
+        elif kind == "possess":
+            if not self.possession_checks:
+                return
+            key = build_possession_location_id(event.get("level"), event.get("path"), event.get("type"))
+            if key is None:
+                return
+            await self.check_locations([key])
 
     async def handle_rescue(self, event):
         location_id = event.get("id")
