@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v0.5.1 (2026-12-08)
+
+### Bug Fixes
+
+- **client**: Resolved an issue with main_path_possessions variable
+  ([`9f396b4`](https://github.com/AndrewLowther/oddworld-exoddus-ap/commit/9f396b47c80707376c68b507f438d90bdb996c6f))
+
+
 ## v0.5.0 (2026-12-07)
 
 ### Features
