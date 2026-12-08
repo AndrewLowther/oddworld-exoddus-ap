@@ -5,7 +5,7 @@ import os
 import time
 
 from . import OddworldExoddusWorld
-from .Locations import build_possession_location_id, main_path_enemy_possessions
+from .Locations import build_possession_location_id
 from CommonClient import CommonContext, get_base_parser, gui_enabled, server_loop
 from NetUtils import ClientStatus
 

@@ -402,7 +402,7 @@ secret_path_mudokon_locations: Dict[str, OddworldExoddusLocationData] = {}
 location_data_table: dict[str, OddworldExoddusLocationData] = {
     **main_path_mudokon_locations,
     **secret_path_mudokon_locations,
-    **main_path_enemy_possessions
+    **main_path_enemy_possession_list
 }
 
 location_table = {name: data.address for name, data in location_data_table.items() if data.address is not None}
