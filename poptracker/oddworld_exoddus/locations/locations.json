@@ -999,10 +999,6 @@
                 "item_count": 1
             },
             {
-                "name": "Path 13",
-                "item_count": 1
-            },
-            {
                 "name": "Path 14",
                 "item_count": 1
             }
@@ -1031,6 +1027,10 @@
                 "item_count": 1
             },
             {
+                "name": "Path 3",
+                "item_count": 1
+            },
+            {
                 "name": "Path 4",
                 "item_count": 1
             },
@@ -1044,14 +1044,6 @@
             },
             {
                 "name": "Path 8",
-                "item_count": 1
-            },
-            {
-                "name": "Path 9",
-                "item_count": 1
-            },
-            {
-                "name": "Path 10",
                 "item_count": 1
             }
         ]
@@ -1087,11 +1079,11 @@
                 "item_count": 1
             },
             {
-                "name": "Path 7",
+                "name": "Path 5",
                 "item_count": 1
             },
             {
-                "name": "Path 11",
+                "name": "Path 7",
                 "item_count": 1
             }
         ]
@@ -1123,11 +1115,7 @@
                 "item_count": 3
             },
             {
-                "name": "Path 9",
-                "item_count": 1
-            },
-            {
-                "name": "Path 11",
+                "name": "Path 10",
                 "item_count": 1
             },
             {
@@ -1140,6 +1128,30 @@
             },
             {
                 "name": "Path 15",
+                "item_count": 1
+            }
+        ]
+    },
+    {
+        "name": "Mudanchee Vault Ender Possessions",
+        "access_rules": [],
+        "visibility_rules": [
+            "opt_possessions"
+        ],
+        "map_locations": [
+            {
+                "map": "mudanchee_vault_ender",
+                "x": 648,
+                "y": 34
+            }
+        ],
+        "sections": [
+            {
+                "name": "Path 9",
+                "item_count": 1
+            },
+            {
+                "name": "Path 10",
                 "item_count": 1
             }
         ]
@@ -1159,20 +1171,12 @@
         ],
         "sections": [
             {
-                "name": "Path 1",
-                "item_count": 1
-            },
-            {
                 "name": "Path 2",
                 "item_count": 1
             },
             {
                 "name": "Path 7",
                 "item_count": 1
-            },
-            {
-                "name": "Path 9",
-                "item_count": 2
             }
         ]
     },
@@ -1192,7 +1196,7 @@
         "sections": [
             {
                 "name": "Path 1",
-                "item_count": 2
+                "item_count": 1
             },
             {
                 "name": "Path 2",
@@ -1220,11 +1224,11 @@
             },
             {
                 "name": "Path 15",
-                "item_count": 2
+                "item_count": 1
             },
             {
                 "name": "Path 16",
-                "item_count": 1
+                "item_count": 2
             },
             {
                 "name": "Path 17",
@@ -1256,6 +1260,66 @@
         "sections": [
             {
                 "name": "Path 1",
+                "item_count": 1
+            }
+        ]
+    },
+    {
+        "name": "FeeCo Depot Ender Possessions",
+        "access_rules": [],
+        "visibility_rules": [
+            "opt_possessions"
+        ],
+        "map_locations": [
+            {
+                "map": "feeco_depot_ender",
+                "x": 648,
+                "y": 34
+            }
+        ],
+        "sections": [
+            {
+                "name": "Path 11",
+                "item_count": 1
+            }
+        ]
+    },
+    {
+        "name": "Slig Barracks Ender Possessions",
+        "access_rules": [],
+        "visibility_rules": [
+            "opt_possessions"
+        ],
+        "map_locations": [
+            {
+                "map": "slig_barracks_ender",
+                "x": 648,
+                "y": 34
+            }
+        ],
+        "sections": [
+            {
+                "name": "Path 11",
+                "item_count": 1
+            }
+        ]
+    },
+    {
+        "name": "Bonewerkz Ender Possessions",
+        "access_rules": [],
+        "visibility_rules": [
+            "opt_possessions"
+        ],
+        "map_locations": [
+            {
+                "map": "bonewerkz_ender",
+                "x": 648,
+                "y": 34
+            }
+        ],
+        "sections": [
+            {
+                "name": "Path 9",
                 "item_count": 1
             }
         ]
