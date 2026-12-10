@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v0.5.2 (2026-12-10)
+
+### Bug Fixes
+
+- **client|tracker**: Building master possession list from full game
+  ([`8cd60a6`](https://github.com/AndrewLowther/oddworld-exoddus-ap/commit/8cd60a61bb1e607476492dc1821be1698044fd73))
+
+
 ## v0.5.1 (2026-12-08)
 
 ### Bug Fixes

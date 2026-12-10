@@ -2,7 +2,7 @@
     "name": "Oddworld: Abe's Exoddus",
     "game_name": "Oddworld Abe's Exoddus",
     "package_uid": "oddworld_exoddus_tracker",
-    "package_version": "0.5.1",
+    "package_version": "0.5.2",
     "platform": "pc",
     "author": "CapNSlaughta",
     "min_poptracker_version": "0.25.0",
