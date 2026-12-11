@@ -28,9 +28,15 @@
         ],
         "sections": [
             {
-                "name": "Mudokons",
-                "item_count": 12
+                "name": "Secret Mudokons",
+                "item_count": 12,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
+        ],
+        "visibility_rules": [
+            "opt_secrets"
         ]
     },
     {
@@ -46,7 +52,14 @@
         "sections": [
             {
                 "name": "Mudokons",
-                "item_count": 12
+                "item_count": 4
+            },
+            {
+                "name": "Secret Mudokons",
+                "item_count": 8,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
         ]
     },
@@ -63,7 +76,14 @@
         "sections": [
             {
                 "name": "Mudokons",
-                "item_count": 20
+                "item_count": 8
+            },
+            {
+                "name": "Secret Mudokons",
+                "item_count": 12,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
         ]
     },
@@ -80,7 +100,14 @@
         "sections": [
             {
                 "name": "Mudokons",
-                "item_count": 13
+                "item_count": 9
+            },
+            {
+                "name": "Secret Mudokons",
+                "item_count": 4,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
         ]
     },
@@ -113,9 +140,15 @@
         ],
         "sections": [
             {
-                "name": "Mudokons",
-                "item_count": 3
+                "name": "Secret Mudokons",
+                "item_count": 3,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
+        ],
+        "visibility_rules": [
+            "opt_secrets"
         ]
     },
     {
@@ -130,14 +163,21 @@
         ],
         "sections": [
             {
-                "name": "Mudokons",
-                "item_count": 2
+                "name": "Secret Mudokons",
+                "item_count": 2,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
+        ],
+        "visibility_rules": [
+            "opt_secrets"
         ]
     },
     {
         "name": "Mudomo Vault/Path 14",
         "access_rules": [
+            "opt_no_level_keys",
             "mv_pass"
         ],
         "map_locations": [
@@ -149,14 +189,21 @@
         ],
         "sections": [
             {
-                "name": "Mudokons",
-                "item_count": 2
+                "name": "Secret Mudokons",
+                "item_count": 2,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
+        ],
+        "visibility_rules": [
+            "opt_secrets"
         ]
     },
     {
         "name": "Mudomo Vault/Path 15",
         "access_rules": [
+            "opt_no_level_keys",
             "mv_pass"
         ],
         "map_locations": [
@@ -168,14 +215,21 @@
         ],
         "sections": [
             {
-                "name": "Mudokons",
-                "item_count": 3
+                "name": "Secret Mudokons",
+                "item_count": 3,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
+        ],
+        "visibility_rules": [
+            "opt_secrets"
         ]
     },
     {
         "name": "Mudanchee Vault/Path 7",
         "access_rules": [
+            "opt_no_level_keys",
             "mcv_pass"
         ],
         "map_locations": [
@@ -187,14 +241,21 @@
         ],
         "sections": [
             {
-                "name": "Mudokons",
-                "item_count": 2
+                "name": "Secret Mudokons",
+                "item_count": 2,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
+        ],
+        "visibility_rules": [
+            "opt_secrets"
         ]
     },
     {
         "name": "Mudanchee Vault/Path 2",
         "access_rules": [
+            "opt_no_level_keys",
             "mcv_pass"
         ],
         "map_locations": [
@@ -206,14 +267,21 @@
         ],
         "sections": [
             {
-                "name": "Mudokons",
-                "item_count": 4
+                "name": "Secret Mudokons",
+                "item_count": 4,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
+        ],
+        "visibility_rules": [
+            "opt_secrets"
         ]
     },
     {
         "name": "Mudanchee Vault/Path 8",
         "access_rules": [
+            "opt_no_level_keys",
             "mcv_pass"
         ],
         "map_locations": [
@@ -225,14 +293,21 @@
         ],
         "sections": [
             {
-                "name": "Mudokons",
-                "item_count": 3
+                "name": "Secret Mudokons",
+                "item_count": 3,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
+        ],
+        "visibility_rules": [
+            "opt_secrets"
         ]
     },
     {
         "name": "Mudanchee Vault Ender/Path 11",
         "access_rules": [
+            "opt_no_level_keys",
             "mcv_pass"
         ],
         "map_locations": [
@@ -269,6 +344,7 @@
     {
         "name": "FeeCo Depot/Path 1",
         "access_rules": [
+            "opt_no_level_keys",
             "fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -280,14 +356,21 @@
         ],
         "sections": [
             {
-                "name": "Mudokons",
-                "item_count": 3
+                "name": "Secret Mudokons",
+                "item_count": 3,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
+        ],
+        "visibility_rules": [
+            "opt_secrets"
         ]
     },
     {
         "name": "FeeCo Depot/Path 4",
         "access_rules": [
+            "opt_no_level_keys",
             "fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -300,13 +383,21 @@
         "sections": [
             {
                 "name": "Mudokons",
-                "item_count": 5
+                "item_count": 4
+            },
+            {
+                "name": "Secret Mudokons",
+                "item_count": 1,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
         ]
     },
     {
         "name": "Bonewerkz/Path 7",
         "access_rules": [
+            "opt_no_level_keys",
             "bw_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -319,13 +410,21 @@
         "sections": [
             {
                 "name": "Mudokons",
-                "item_count": 8
+                "item_count": 1
+            },
+            {
+                "name": "Secret Mudokons",
+                "item_count": 7,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
         ]
     },
     {
         "name": "Bonewerkz/Path 3",
         "access_rules": [
+            "opt_no_level_keys",
             "bw_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -338,13 +437,21 @@
         "sections": [
             {
                 "name": "Mudokons",
-                "item_count": 10
+                "item_count": 9
+            },
+            {
+                "name": "Secret Mudokons",
+                "item_count": 1,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
         ]
     },
     {
         "name": "Bonewerkz/Path 4",
         "access_rules": [
+            "opt_no_level_keys",
             "bw_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -356,14 +463,21 @@
         ],
         "sections": [
             {
-                "name": "Mudokons",
-                "item_count": 4
+                "name": "Secret Mudokons",
+                "item_count": 4,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
+        ],
+        "visibility_rules": [
+            "opt_secrets"
         ]
     },
     {
         "name": "Bonewerkz Ender/Path 12",
         "access_rules": [
+            "opt_no_level_keys",
             "bw_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -383,6 +497,7 @@
     {
         "name": "Slig Barracks/Path 13",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -402,6 +517,7 @@
     {
         "name": "Slig Barracks/Path 10",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -421,6 +537,7 @@
     {
         "name": "Slig Barracks/Path 5",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -433,13 +550,21 @@
         "sections": [
             {
                 "name": "Mudokons",
-                "item_count": 7
+                "item_count": 5
+            },
+            {
+                "name": "Secret Mudokons",
+                "item_count": 2,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
         ]
     },
     {
         "name": "Slig Barracks/Path 15",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -459,6 +584,7 @@
     {
         "name": "Slig Barracks/Path 9",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -478,6 +604,7 @@
     {
         "name": "Slig Barracks/Path 14",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -490,13 +617,21 @@
         "sections": [
             {
                 "name": "Mudokons",
-                "item_count": 7
+                "item_count": 5
+            },
+            {
+                "name": "Secret Mudokons",
+                "item_count": 2,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
         ]
     },
     {
         "name": "Slig Barracks Ender/Path 16",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -516,6 +651,7 @@
     {
         "name": "FeeCo Depot Ender/Path 14",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,bw_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -535,6 +671,7 @@
     {
         "name": "FeeCo Depot/Path 2",
         "access_rules": [
+            "opt_no_level_keys",
             "fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -546,14 +683,21 @@
         ],
         "sections": [
             {
-                "name": "Mudokons",
-                "item_count": 3
+                "name": "Secret Mudokons",
+                "item_count": 3,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
+        ],
+        "visibility_rules": [
+            "opt_secrets"
         ]
     },
     {
         "name": "FeeCo Depot/Path 5",
         "access_rules": [
+            "opt_no_level_keys",
             "fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -573,6 +717,7 @@
     {
         "name": "Soulstorm Brewery/Path 12",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,br_pass,bw_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -592,6 +737,7 @@
     {
         "name": "Soulstorm Brewery/Path 18",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,br_pass,bw_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -611,6 +757,7 @@
     {
         "name": "Soulstorm Brewery/Path 19",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,br_pass,bw_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -630,6 +777,7 @@
     {
         "name": "Soulstorm Brewery/Path 2",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,br_pass,bw_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -649,6 +797,7 @@
     {
         "name": "Soulstorm Brewery/Path 1",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,br_pass,bw_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -668,6 +817,7 @@
     {
         "name": "Soulstorm Brewery/Path 14",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,br_pass,bw_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -687,6 +837,7 @@
     {
         "name": "Soulstorm Brewery/Path 3",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,br_pass,bw_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -706,6 +857,7 @@
     {
         "name": "Soulstorm Brewery/Path 17",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,br_pass,bw_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -725,6 +877,7 @@
     {
         "name": "Soulstorm Brewery/Path 21",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,br_pass,bw_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -744,6 +897,7 @@
     {
         "name": "Soulstorm Brewery/Path 6",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,br_pass,bw_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -756,13 +910,21 @@
         "sections": [
             {
                 "name": "Mudokons",
-                "item_count": 8
+                "item_count": 3
+            },
+            {
+                "name": "Secret Mudokons",
+                "item_count": 5,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
         ]
     },
     {
         "name": "Soulstorm Brewery/Path 5",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,br_pass,bw_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -782,6 +944,7 @@
     {
         "name": "Soulstorm Brewery/Path 10",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,br_pass,bw_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -801,6 +964,7 @@
     {
         "name": "Soulstorm Brewery/Path 9",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,br_pass,bw_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -820,6 +984,7 @@
     {
         "name": "Soulstorm Brewery/Path 11",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,br_pass,bw_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -839,6 +1004,7 @@
     {
         "name": "Soulstorm Brewery/Path 20",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,br_pass,bw_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -858,6 +1024,7 @@
     {
         "name": "Soulstorm Brewery/Path 15",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,br_pass,bw_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -869,14 +1036,21 @@
         ],
         "sections": [
             {
-                "name": "Mudokons",
-                "item_count": 3
+                "name": "Secret Mudokons",
+                "item_count": 3,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
+        ],
+        "visibility_rules": [
+            "opt_secrets"
         ]
     },
     {
         "name": "Soulstorm Brewery/Path 4",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,br_pass,bw_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [
@@ -896,6 +1070,7 @@
     {
         "name": "Soulstorm Brewery Ender/Path 1",
         "access_rules": [
+            "opt_no_level_keys",
             "ba_pass,br_pass,bw_pass,fd_pass,mcv_pass,mv_pass"
         ],
         "map_locations": [

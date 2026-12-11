@@ -30,6 +30,18 @@
         "img": "images/items/possess.png"
     },
     {
+        "name": "Secret Mudokons",
+        "type": "toggle",
+        "codes": "opt_secrets",
+        "initial_active_state": true
+    },
+    {
+        "name": "No Level Keys",
+        "type": "toggle",
+        "codes": "opt_no_level_keys",
+        "initial_active_state": true
+    },
+    {
         "name": "Mudanchee Vault Key",
         "type": "toggle",
         "img": "images/items/mcv_pass.png",

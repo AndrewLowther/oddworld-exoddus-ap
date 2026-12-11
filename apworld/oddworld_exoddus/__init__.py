@@ -8,7 +8,7 @@ from .settings_group import OddworldExoddusSettings
 from .Regions import region_data_table
 from .Items import OddworldExoddusItem, item_data_table, item_table, unlockable_item_data_table
 from .Names import ItemName
-from .Locations import main_path_mudokon_locations, location_table, main_path_enemy_possession_list
+from .Locations import main_path_mudokon_locations, secret_path_mudokon_locations, location_table, main_path_enemy_possession_list
 
 class OddworldExoddusWebWorld(WebWorld):
     theme = "stone"
@@ -64,6 +64,9 @@ class OddworldExoddusWorld(World):
 
         location_count: int = len(main_path_mudokon_locations)
 
+        if self.options.secret_mudokons:
+            location_count += len(secret_path_mudokon_locations)
+
         if self.options.possession_checks:
             location_count += len(main_path_enemy_possession_list)
 
@@ -95,6 +98,8 @@ class OddworldExoddusWorld(World):
             possible_locations = {
                 **main_path_mudokon_locations
             }
+            if self.options.secret_mudokons:
+                possible_locations.update(secret_path_mudokon_locations)
             if self.options.possession_checks:
                 possible_locations.update(main_path_enemy_possession_list)
             region.add_locations({
@@ -118,5 +123,6 @@ class OddworldExoddusWorld(World):
             "death_link_amnesty": self.options.death_link_amnesty.value,
             "mudokons_required": self.mudokons_required,
             "level_keys": self.options.level_keys.value,
-            "possession_checks": self.options.possession_checks.value
+            "possession_checks": self.options.possession_checks.value,
+            "secret_mudokons": self.options.secret_mudokons.value,
         }
