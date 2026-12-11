@@ -1,4 +1,4 @@
-from Options import DeathLink, OptionGroup, PerGameCommonOptions, Range, Toggle
+from Options import DeathLink, OptionGroup, PerGameCommonOptions, Range, Toggle, DefaultOnToggle
 from dataclasses import dataclass
 
 class DeathLinkAmnesty(Range):
@@ -44,10 +44,17 @@ class PossessionChecks(Toggle):
     display_name = "Possession Checks"
     default = False
 
+class SecretMudokons(DefaultOnToggle):
+    """
+    Include the Mudokons in secret areas as checks.
+    """
+    display_name = "Secret Mudokons"
+
 oddworld_exoddus_options_groups = [
     OptionGroup("Gameplay Options", [
         LevelKeys,
         PossessionChecks,
+        SecretMudokons,
     ]),
     OptionGroup("Goal Options", [
         TotalMudokons,
@@ -63,6 +70,7 @@ class OddworldExoddusOptions(PerGameCommonOptions):
     level_keys: LevelKeys
 
     possession_checks: PossessionChecks
-  
+    secret_mudokons: SecretMudokons
+
     mudokons_to_save: TotalMudokons
     mudokons_required_percentage: MudokonsRequiredPercentage

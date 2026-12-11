@@ -28,9 +28,15 @@
         ],
         "sections": [
             {
-                "name": "Mudokons",
-                "item_count": 12
+                "name": "Secret Mudokons",
+                "item_count": 12,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
+        ],
+        "visibility_rules": [
+            "opt_secrets"
         ]
     },
     {
@@ -46,7 +52,14 @@
         "sections": [
             {
                 "name": "Mudokons",
-                "item_count": 12
+                "item_count": 4
+            },
+            {
+                "name": "Secret Mudokons",
+                "item_count": 8,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
         ]
     },
@@ -63,7 +76,14 @@
         "sections": [
             {
                 "name": "Mudokons",
-                "item_count": 20
+                "item_count": 8
+            },
+            {
+                "name": "Secret Mudokons",
+                "item_count": 12,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
         ]
     },
@@ -80,7 +100,14 @@
         "sections": [
             {
                 "name": "Mudokons",
-                "item_count": 13
+                "item_count": 9
+            },
+            {
+                "name": "Secret Mudokons",
+                "item_count": 4,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
         ]
     },
@@ -113,9 +140,15 @@
         ],
         "sections": [
             {
-                "name": "Mudokons",
-                "item_count": 3
+                "name": "Secret Mudokons",
+                "item_count": 3,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
+        ],
+        "visibility_rules": [
+            "opt_secrets"
         ]
     },
     {
@@ -130,9 +163,15 @@
         ],
         "sections": [
             {
-                "name": "Mudokons",
-                "item_count": 2
+                "name": "Secret Mudokons",
+                "item_count": 2,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
+        ],
+        "visibility_rules": [
+            "opt_secrets"
         ]
     },
     {
@@ -149,9 +188,15 @@
         ],
         "sections": [
             {
-                "name": "Mudokons",
-                "item_count": 2
+                "name": "Secret Mudokons",
+                "item_count": 2,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
+        ],
+        "visibility_rules": [
+            "opt_secrets"
         ]
     },
     {
@@ -168,9 +213,15 @@
         ],
         "sections": [
             {
-                "name": "Mudokons",
-                "item_count": 3
+                "name": "Secret Mudokons",
+                "item_count": 3,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
+        ],
+        "visibility_rules": [
+            "opt_secrets"
         ]
     },
     {
@@ -187,9 +238,15 @@
         ],
         "sections": [
             {
-                "name": "Mudokons",
-                "item_count": 2
+                "name": "Secret Mudokons",
+                "item_count": 2,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
+        ],
+        "visibility_rules": [
+            "opt_secrets"
         ]
     },
     {
@@ -206,9 +263,15 @@
         ],
         "sections": [
             {
-                "name": "Mudokons",
-                "item_count": 4
+                "name": "Secret Mudokons",
+                "item_count": 4,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
+        ],
+        "visibility_rules": [
+            "opt_secrets"
         ]
     },
     {
@@ -225,9 +288,15 @@
         ],
         "sections": [
             {
-                "name": "Mudokons",
-                "item_count": 3
+                "name": "Secret Mudokons",
+                "item_count": 3,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
+        ],
+        "visibility_rules": [
+            "opt_secrets"
         ]
     },
     {
@@ -280,9 +349,15 @@
         ],
         "sections": [
             {
-                "name": "Mudokons",
-                "item_count": 3
+                "name": "Secret Mudokons",
+                "item_count": 3,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
+        ],
+        "visibility_rules": [
+            "opt_secrets"
         ]
     },
     {
@@ -300,7 +375,14 @@
         "sections": [
             {
                 "name": "Mudokons",
-                "item_count": 5
+                "item_count": 4
+            },
+            {
+                "name": "Secret Mudokons",
+                "item_count": 1,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
         ]
     },
@@ -319,7 +401,14 @@
         "sections": [
             {
                 "name": "Mudokons",
-                "item_count": 8
+                "item_count": 1
+            },
+            {
+                "name": "Secret Mudokons",
+                "item_count": 7,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
         ]
     },
@@ -338,7 +427,14 @@
         "sections": [
             {
                 "name": "Mudokons",
-                "item_count": 10
+                "item_count": 9
+            },
+            {
+                "name": "Secret Mudokons",
+                "item_count": 1,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
         ]
     },
@@ -356,9 +452,15 @@
         ],
         "sections": [
             {
-                "name": "Mudokons",
-                "item_count": 4
+                "name": "Secret Mudokons",
+                "item_count": 4,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
+        ],
+        "visibility_rules": [
+            "opt_secrets"
         ]
     },
     {
@@ -433,7 +535,14 @@
         "sections": [
             {
                 "name": "Mudokons",
-                "item_count": 7
+                "item_count": 5
+            },
+            {
+                "name": "Secret Mudokons",
+                "item_count": 2,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
         ]
     },
@@ -490,7 +599,14 @@
         "sections": [
             {
                 "name": "Mudokons",
-                "item_count": 7
+                "item_count": 5
+            },
+            {
+                "name": "Secret Mudokons",
+                "item_count": 2,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
         ]
     },
@@ -546,9 +662,15 @@
         ],
         "sections": [
             {
-                "name": "Mudokons",
-                "item_count": 3
+                "name": "Secret Mudokons",
+                "item_count": 3,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
+        ],
+        "visibility_rules": [
+            "opt_secrets"
         ]
     },
     {
@@ -756,7 +878,14 @@
         "sections": [
             {
                 "name": "Mudokons",
-                "item_count": 8
+                "item_count": 3
+            },
+            {
+                "name": "Secret Mudokons",
+                "item_count": 5,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
         ]
     },
@@ -869,9 +998,15 @@
         ],
         "sections": [
             {
-                "name": "Mudokons",
-                "item_count": 3
+                "name": "Secret Mudokons",
+                "item_count": 3,
+                "visibility_rules": [
+                    "opt_secrets"
+                ]
             }
+        ],
+        "visibility_rules": [
+            "opt_secrets"
         ]
     },
     {

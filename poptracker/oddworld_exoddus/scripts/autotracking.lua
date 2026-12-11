@@ -60,6 +60,11 @@ local function on_clear(slot_data)
     if slot_data.possession_checks ~= nil then
         set_active("opt_possessions", truthy(slot_data.possession_checks))
     end
+    local secrets = true
+    if slot_data and slot_data["secret_mudokons"] ~= nil then
+        secrets = truthy(slot_data["secret_mudokons"])
+    end
+    set_active("opt_secrets", secrets)
     show_goal()
 end
 
