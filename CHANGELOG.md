@@ -2,6 +2,25 @@
 
 <!-- version list -->
 
+## v0.6.0 (2026-12-11)
+
+### Bug Fixes
+
+- **tracker**: Formatting on locations variable
+  ([`fc650de`](https://github.com/AndrewLowther/oddworld-exoddus-ap/commit/fc650deb38053b97e40fc5652a45521ff25e98af))
+
+- **tracker**: Turning off level keys showed mudokons as out of logic
+  ([`79f0722`](https://github.com/AndrewLowther/oddworld-exoddus-ap/commit/79f07224db68736d99c326481d5725d16d398a6f))
+
+### Features
+
+- **client**: Adding option for including secret area mudokons
+  ([`4f3791c`](https://github.com/AndrewLowther/oddworld-exoddus-ap/commit/4f3791c46ff84177ea7c6f53d0fcd827fc402458))
+
+- **tracker**: Adding support for secret area mudokons
+  ([`4f3791c`](https://github.com/AndrewLowther/oddworld-exoddus-ap/commit/4f3791c46ff84177ea7c6f53d0fcd827fc402458))
+
+
 ## v0.5.2 (2026-12-10)
 
 ### Bug Fixes
