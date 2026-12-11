@@ -64,7 +64,12 @@ local function on_clear(slot_data)
     if slot_data and slot_data["secret_mudokons"] ~= nil then
         secrets = truthy(slot_data["secret_mudokons"])
     end
+    local level_keys = true
+    if slot_data and slot_data["level_keys"] ~= nil then
+        level_keys = truthy(slot_data["level_keys"])
+    end
     set_active("opt_secrets", secrets)
+    set_active("opt_no_level_keys", not level_keys)
     show_goal()
 end
 
