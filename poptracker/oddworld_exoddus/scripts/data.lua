@@ -7,7 +7,8 @@ KEY_CODES = {
     ["Soulstorm Brewery Key"] = "br_pass",
 }
 
-LOC = {[16847720] = "Necrum Mines/Path 1/Mudokons",
+LOC = {
+    [16847720] = "Necrum Mines/Path 1/Mudokons",
     [16848656] = "Necrum Mines/Path 1/Mudokons",
     [16849420] = "Necrum Mines/Path 1/Mudokons",
     [16849468] = "Necrum Mines/Path 1/Mudokons",
