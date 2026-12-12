@@ -44,7 +44,10 @@ local function reset_sections()
     end
 end
 
-
+function enough_mudokons()
+    local saved = object("saved")
+    return (saved and saved.AcquiredCount or 0) >= required
+end
 
 local function on_clear(slot_data)
     counted, found, total = {}, 0, 0
