@@ -1070,8 +1070,8 @@
     {
         "name": "Soulstorm Brewery Ender/Path 1",
         "access_rules": [
-            "opt_no_level_keys",
-            "ba_pass,br_pass,bw_pass,fd_pass,mcv_pass,mv_pass"
+            "opt_no_level_keys,$enough_mudokons",
+            "ba_pass,br_pass,bw_pass,fd_pass,mcv_pass,mv_pass,$enough_mudokons"
         ],
         "map_locations": [
             {
