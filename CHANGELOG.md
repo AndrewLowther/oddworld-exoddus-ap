@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v0.6.1 (2026-12-15)
+
+### Bug Fixes
+
+- **tracker**: Ender shows as in logic when not enough mudokons
+  ([`af0941b`](https://github.com/AndrewLowther/oddworld-exoddus-ap/commit/af0941b8d554d597d4fc88aab9fa65724cdae9d2))
+
+
 ## v0.6.0 (2026-12-11)
 
 ### Bug Fixes
